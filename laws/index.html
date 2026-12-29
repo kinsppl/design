@@ -3,24 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UX laws · Kinsppl design</title>
+<title>UX laws · JY Not design</title>
 <link rel="stylesheet" href="../css/tokens.css">
 <link rel="stylesheet" href="../css/sheet.css">
 <link rel="stylesheet" href="../css/page.css">
+<link rel="stylesheet" href="../css/dark.css">
 <style>
 /* This page only. Parts live in css/. */
 *{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--navy);font:var(--p-body)}
 main{max-width:480px;margin:0 auto;padding-bottom:24px}section{padding:12px 16px}h1{font:var(--p-heading);letter-spacing:-.02em;margin:0 0 12px}h1 small{font:var(--p-help);color:var(--quiet);letter-spacing:0}
-.find{padding:16px 16px 4px}.find .field{margin:0}.none{margin:16px;text-align:center;color:var(--quiet)}
+.find{padding:8px 16px 4px}.find .field{margin:0}.none{margin:16px;text-align:center;color:var(--quiet)}
 .law{background:var(--white);border-radius:18px;margin-bottom:8px;box-shadow:0 1px 4px rgb(0 0 0/.04)}.law summary{display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;list-style:none;border-radius:18px}.law summary::-webkit-details-marker{display:none}
-.sym{flex:none;width:48px;text-align:center;font-size:18px;line-height:24px;white-space:nowrap}.nm{flex:1;min-width:0}.nm strong{display:block;font:var(--p-name)}.nm>span{display:block}
+.sym{flex:none;width:48px;text-align:center;font-size:16px;line-height:24px;white-space:nowrap}.nm{flex:1;min-width:0}.nm strong{display:block;font:var(--p-name)}.nm>span{display:block}
 .law svg{flex:none;width:20px;height:20px}.law[open] svg{transform:rotate(180deg)}
 .law dl{margin:0;padding:0 16px 16px 76px}.law dt{font:var(--p-help);color:var(--quiet);margin-top:8px}.law dd{margin:0}[hidden]{display:none!important}
-.tabs a{flex:1;display:flex;align-items:center;justify-content:center;height:40px;border-radius:var(--round);color:var(--navy);font:var(--p-tag);letter-spacing:-.02em;text-decoration:none}.tabs a[aria-current]{background:var(--white);box-shadow:0 2px 6px rgb(0 0 0/.08)}.sitenav{margin:16px 16px 0}
+.sitenav{margin:16px 16px 0}
+.mode{position:sticky;top:0;z-index:50;padding:12px 16px 4px;background:var(--page)}
 </style>
 </head>
 <body><main>
-<nav class="tabs sitenav" aria-label="Kinsppl design"><a href="../">Design system</a><a href="../laws/" aria-current=page>UX laws</a></nav>
+<nav class="tabs sitenav" aria-label="JY Not design"><a href="../">Design system</a><a href="../laws/" aria-current=page>UX laws</a></nav>
+<div class="mode"><div class="tabs" role="group" aria-label="Mode"><button data-mode="light" aria-pressed="true">Light: Kinsppl</button><button data-mode="dark" aria-pressed="false">Dark: Bluejesus</button></div></div>
+<script src="../js/mode.js"></script>
 <div class="find"><label class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search 119 UX laws" aria-label="Search UX laws"></label></div>
 <section id="information"><h1>Information <small>34</small></h1>
 <details class="law"><summary><span class="sym" aria-hidden="true">🔀⏳</span><span class="nm"><strong>Hick&#x27;s Law</strong><span>Speed up decisions by limiting choices.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><dl><dt>Use when</dt><dd>Menus, onboarding, main actions.</dd><dt>Don't use when</dt><dd>Experts need every option in front of them.</dd><dt>Trade-off</dt><dd>Fewer choices can hide options some users need.</dd></dl></details>
