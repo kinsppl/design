@@ -1,5 +1,11 @@
-# Kinsdesign
+# Kinsppl design
 
-The Kinsdesign service page: Kinsppl designs your experience with you, the room, the companion app, and how they connect.
+Published at design.kinsppl.com. Plain HTML, no build step. GitHub Pages, from the root of `main`.
 
-Built from the same page as kinsppl/resume-review (header, sections, booking sheet), with the shared Kinsppl footer. Plain HTML, no build step. Runs on GitHub Pages from the root of `main`.
+- `index.html`: the Kinsppl design system, every part live
+- `css/`, `js/`, `assets/`, `dist/`, `parts.json`, `AGENTS.md`, `tools/`, `old/`: the design system, copied from kinsppl/design-system at 685389d
+- `laws/`: 119 UX laws (`laws.json` holds the same text as data)
+- `kinsdesign/`: the Kinsdesign service page, which was the main page before
+- `gate-preview/`: the GATE prototype
+
+The design system is a copy. When kinsppl/design-system changes, copy the new files here again and keep the links at the top of `index.html`.

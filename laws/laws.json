@@ -1,0 +1,1192 @@
+[
+ {
+  "number": 1,
+  "symbol": "🔀⏳",
+  "name": "Hick's Law",
+  "group": "Information",
+  "purpose": "Speed up decisions by limiting choices.",
+  "use_when": "Menus, onboarding, main actions.",
+  "dont_use_when": "Experts need every option in front of them.",
+  "trade_off": "Fewer choices can hide options some users need."
+ },
+ {
+  "number": 2,
+  "symbol": "🔎✅",
+  "name": "Confirmation Bias",
+  "group": "Information",
+  "purpose": "Match your message to what users already believe.",
+  "use_when": "Value messages, onboarding copy.",
+  "dont_use_when": "Reading research results, where it skews your view.",
+  "trade_off": "Confirming beliefs can stop users from learning something new."
+ },
+ {
+  "number": 3,
+  "symbol": "🧲💭",
+  "name": "Priming",
+  "group": "Information",
+  "purpose": "Set a mood or idea before a key choice.",
+  "use_when": "Before sign-up, pricing or a request.",
+  "dont_use_when": "The cue would mislead users.",
+  "trade_off": "Strong priming can feel manipulative."
+ },
+ {
+  "number": 4,
+  "symbol": "🧠🏋️",
+  "name": "Cognitive Load",
+  "group": "Information",
+  "purpose": "Keep mental effort low so tasks feel easy.",
+  "use_when": "Forms, checkout, dense screens.",
+  "dont_use_when": "Cutting needed information just to look simple.",
+  "trade_off": "Too little information makes users guess."
+ },
+ {
+  "number": 5,
+  "symbol": "⚓",
+  "name": "Anchoring Bias",
+  "group": "Information",
+  "purpose": "Set the first number users compare against.",
+  "use_when": "Pricing pages, plans, discounts.",
+  "dont_use_when": "The \"original\" price is fake.",
+  "trade_off": "Anchors that feel false damage trust."
+ },
+ {
+  "number": 6,
+  "symbol": "👉",
+  "name": "Nudge",
+  "group": "Information",
+  "purpose": "Guide users to a good choice without forcing them.",
+  "use_when": "Defaults, reminders, a highlighted option.",
+  "dont_use_when": "The choice helps the business but hurts the user.",
+  "trade_off": "Nudges can turn into dark patterns."
+ },
+ {
+  "number": 7,
+  "symbol": "🪜",
+  "name": "Progressive Disclosure",
+  "group": "Information",
+  "purpose": "Show the basics first and details on request.",
+  "use_when": "Settings, complex tools, onboarding.",
+  "dont_use_when": "Users need the information right away.",
+  "trade_off": "Advanced features take extra taps."
+ },
+ {
+  "number": 8,
+  "symbol": "🎯",
+  "name": "Fitts's Law",
+  "group": "Information",
+  "purpose": "Make important targets big and close.",
+  "use_when": "Main buttons, mobile tap areas.",
+  "dont_use_when": "The action deletes or cannot be undone.",
+  "trade_off": "Big targets use screen space."
+ },
+ {
+  "number": 9,
+  "symbol": "🔦",
+  "name": "Attentional Bias",
+  "group": "Information",
+  "purpose": "Design around what users are already thinking about.",
+  "use_when": "Content tied to the user's current goal.",
+  "dont_use_when": "You expect users to notice something off their goal.",
+  "trade_off": "Important side information can go unseen."
+ },
+ {
+  "number": 10,
+  "symbol": "❤️🌉",
+  "name": "Empathy Gap",
+  "group": "Information",
+  "purpose": "Design for users' real emotional state.",
+  "use_when": "Stressful flows like payments and errors.",
+  "dont_use_when": "You only test with calm users.",
+  "trade_off": "Extra care for stressed users can add steps for calm ones."
+ },
+ {
+  "number": 11,
+  "symbol": "📍👁️",
+  "name": "Visual Anchors",
+  "group": "Information",
+  "purpose": "Lead the eye to key content.",
+  "use_when": "Headlines, hero images, key numbers.",
+  "dont_use_when": "The screen already has several anchors.",
+  "trade_off": "One strong anchor pulls focus from everything else."
+ },
+ {
+  "number": 12,
+  "symbol": "🦩",
+  "name": "Von Restorff Effect",
+  "group": "Information",
+  "purpose": "Make the key item stand out.",
+  "use_when": "Main button, recommended plan.",
+  "dont_use_when": "You want to highlight many items at once.",
+  "trade_off": "If everything stands out, nothing does."
+ },
+ {
+  "number": 13,
+  "symbol": "🔺",
+  "name": "Visual Hierarchy",
+  "group": "Information",
+  "purpose": "Order content by importance.",
+  "use_when": "Every screen layout.",
+  "dont_use_when": "Items truly have equal weight, like a photo grid.",
+  "trade_off": "Items low in the order get less attention."
+ },
+ {
+  "number": 14,
+  "symbol": "🎧",
+  "name": "Selective Attention",
+  "group": "Information",
+  "purpose": "Keep key information inside the user's focus.",
+  "use_when": "Task flows, alerts about the current task.",
+  "dont_use_when": "Placing critical information where ads usually sit.",
+  "trade_off": "Users miss changes outside their focus."
+ },
+ {
+  "number": 15,
+  "symbol": "✈️🕳️",
+  "name": "Survivorship Bias",
+  "group": "Information",
+  "purpose": "Learn from users who left, not only those who stayed.",
+  "use_when": "Analytics, research, churn reviews.",
+  "dont_use_when": "Judging success only from active users.",
+  "trade_off": "Finding users who left takes more research effort."
+ },
+ {
+  "number": 16,
+  "symbol": "🙈📢",
+  "name": "Banner Blindness",
+  "group": "Information",
+  "purpose": "Keep key content from looking like an ad.",
+  "use_when": "Promotions, announcements, calls to action.",
+  "dont_use_when": "Using flashy boxed banners for important information.",
+  "trade_off": "Content that looks less like an ad can look less exciting."
+ },
+ {
+  "number": 17,
+  "symbol": "🧩🧩",
+  "name": "Juxtaposition",
+  "group": "Information",
+  "purpose": "Group related elements by placing them close and alike.",
+  "use_when": "Cards, forms, toolbars.",
+  "dont_use_when": "The items are unrelated.",
+  "trade_off": "Tight groups can hide differences between items."
+ },
+ {
+  "number": 18,
+  "symbol": "🚪🖐️",
+  "name": "Signifiers",
+  "group": "Information",
+  "purpose": "Show what an element does before it is used.",
+  "use_when": "Buttons, links, draggable items.",
+  "dont_use_when": "Flat styling removes every cue.",
+  "trade_off": "Strong cues can add visual clutter."
+ },
+ {
+  "number": 19,
+  "symbol": "⚫⚪",
+  "name": "Contrast",
+  "group": "Information",
+  "purpose": "Pull attention to what matters.",
+  "use_when": "Calls to action, warnings, key data.",
+  "dont_use_when": "Important text would end up low contrast.",
+  "trade_off": "Heavy contrast everywhere tires the eye."
+ },
+ {
+  "number": 20,
+  "symbol": "🔔",
+  "name": "External Trigger",
+  "group": "Information",
+  "purpose": "Put the next step inside the prompt itself.",
+  "use_when": "Emails, push notifications, empty states.",
+  "dont_use_when": "Users already get many prompts.",
+  "trade_off": "Too many triggers get muted or ignored."
+ },
+ {
+  "number": 21,
+  "symbol": "🪤",
+  "name": "Decoy Effect",
+  "group": "Information",
+  "purpose": "Add an option that makes the target look better.",
+  "use_when": "Pricing tiers.",
+  "dont_use_when": "It misleads users about value.",
+  "trade_off": "Users who notice it feel tricked."
+ },
+ {
+  "number": 22,
+  "symbol": "🎭",
+  "name": "Centre-Stage Effect",
+  "group": "Information",
+  "purpose": "Place the preferred option in the middle.",
+  "use_when": "Plan tables, product rows.",
+  "dont_use_when": "The middle option is not best for most users.",
+  "trade_off": "The other options get less attention."
+ },
+ {
+  "number": 23,
+  "symbol": "🖼️",
+  "name": "Framing",
+  "group": "Information",
+  "purpose": "Present information in the way that helps understanding.",
+  "use_when": "Pricing, statistics, privacy choices.",
+  "dont_use_when": "The frame hides the real cost or risk.",
+  "trade_off": "Every frame leaves another view out."
+ },
+ {
+  "number": 24,
+  "symbol": "🤝📏",
+  "name": "Law of Proximity",
+  "group": "Information",
+  "purpose": "Show what belongs together through spacing.",
+  "use_when": "Form labels, card content, menus.",
+  "dont_use_when": "Unrelated items would sit at equal distance.",
+  "trade_off": "Tight spacing can feel cramped."
+ },
+ {
+  "number": 25,
+  "symbol": "⚖️🧱",
+  "name": "Tesler's Law",
+  "group": "Information",
+  "purpose": "Decide who handles complexity that cannot be removed.",
+  "use_when": "Smart defaults, automation.",
+  "dont_use_when": "Simplifying would take control away from users.",
+  "trade_off": "Hiding complexity moves the work to your team."
+ },
+ {
+  "number": 26,
+  "symbol": "✨",
+  "name": "Spark Effect",
+  "group": "Information",
+  "purpose": "Make the first step tiny.",
+  "use_when": "Sign-up, onboarding, habit features.",
+  "dont_use_when": "Splitting the task would make it feel endless.",
+  "trade_off": "Small steps can hide the full effort ahead."
+ },
+ {
+  "number": 27,
+  "symbol": "🔁",
+  "name": "Feedback Loop",
+  "group": "Information",
+  "purpose": "Confirm what each action did.",
+  "use_when": "Buttons, uploads, saves, errors.",
+  "dont_use_when": "The result is already obvious on screen.",
+  "trade_off": "Too much feedback becomes noise."
+ },
+ {
+  "number": 28,
+  "symbol": "🔮💭",
+  "name": "Expectations Bias",
+  "group": "Information",
+  "purpose": "Set expectations that match the real experience.",
+  "use_when": "Marketing pages, loading states, onboarding.",
+  "dont_use_when": "You would be overpromising.",
+  "trade_off": "Lower expectations can reduce first interest."
+ },
+ {
+  "number": 29,
+  "symbol": "💅",
+  "name": "Aesthetic-Usability Effect",
+  "group": "Information",
+  "purpose": "Use good looks to build trust and patience.",
+  "use_when": "First impressions, landing pages.",
+  "dont_use_when": "Polish would hide usability problems.",
+  "trade_off": "Beauty can hide real problems during testing."
+ },
+ {
+  "number": 107,
+  "symbol": "🍬🍭",
+  "name": "Choice Overload",
+  "group": "Information",
+  "purpose": "Avoid overwhelming users with options.",
+  "use_when": "Catalogs, plans, settings.",
+  "dont_use_when": "Experts want to compare everything.",
+  "trade_off": "Fewer options can miss some users' needs."
+ },
+ {
+  "number": 111,
+  "symbol": "🗂️⬜",
+  "name": "Law of Common Region",
+  "group": "Information",
+  "purpose": "Group items with a clear border or background.",
+  "use_when": "Cards, sections, panels.",
+  "dont_use_when": "Everything would end up boxed.",
+  "trade_off": "Many boxes add visual weight."
+ },
+ {
+  "number": 112,
+  "symbol": "🔗",
+  "name": "Law of Uniform Connectedness",
+  "group": "Information",
+  "purpose": "Link related elements with lines or shared color.",
+  "use_when": "Steps, timelines, toggles.",
+  "dont_use_when": "The items are not related.",
+  "trade_off": "Lines and frames add clutter."
+ },
+ {
+  "number": 117,
+  "symbol": "🌗",
+  "name": "Figure-Ground",
+  "group": "Information",
+  "purpose": "Make clear what sits in front.",
+  "use_when": "Modals, menus, overlays.",
+  "dont_use_when": "The dimming is too weak to separate layers.",
+  "trade_off": "Overlays hide the content behind them."
+ },
+ {
+  "number": 118,
+  "symbol": "〰️",
+  "name": "Law of Continuity",
+  "group": "Information",
+  "purpose": "Guide the eye along a line or curve.",
+  "use_when": "Carousels, progress lines, reading paths.",
+  "dont_use_when": "The line would break between related items.",
+  "trade_off": "Strong paths can lead the eye past other content."
+ },
+ {
+  "number": 30,
+  "symbol": "👥",
+  "name": "Social Proof",
+  "group": "Meaning",
+  "purpose": "Show what others do to build trust.",
+  "use_when": "Reviews, user counts, testimonials.",
+  "dont_use_when": "The numbers are fake or very small.",
+  "trade_off": "Low numbers can scare users away."
+ },
+ {
+  "number": 31,
+  "symbol": "⌛💎",
+  "name": "Scarcity",
+  "group": "Meaning",
+  "purpose": "Raise value by showing limited supply.",
+  "use_when": "Real limited stock or time offers.",
+  "dont_use_when": "The countdown is fake.",
+  "trade_off": "False scarcity destroys trust."
+ },
+ {
+  "number": 32,
+  "symbol": "🕳️❓",
+  "name": "Curiosity Gap",
+  "group": "Meaning",
+  "purpose": "Make users want the missing piece.",
+  "use_when": "Headlines, teasers, locked features.",
+  "dont_use_when": "The reveal does not pay off.",
+  "trade_off": "Unmet curiosity turns into frustration."
+ },
+ {
+  "number": 33,
+  "symbol": "🗺️🧠",
+  "name": "Mental Model",
+  "group": "Meaning",
+  "purpose": "Match how users already think things work.",
+  "use_when": "Navigation, naming, flows.",
+  "dont_use_when": "You invent new patterns without a reason.",
+  "trade_off": "Matching old models can limit new ideas."
+ },
+ {
+  "number": 34,
+  "symbol": "🏠",
+  "name": "Familiarity Bias",
+  "group": "Meaning",
+  "purpose": "Use known patterns so users feel safe.",
+  "use_when": "Core navigation, forms, icons.",
+  "dont_use_when": "A new pattern is clearly better.",
+  "trade_off": "Too familiar can feel generic."
+ },
+ {
+  "number": 35,
+  "symbol": "😇",
+  "name": "Halo Effect",
+  "group": "Meaning",
+  "purpose": "Let one strong trait lift the whole impression.",
+  "use_when": "First screen, brand, key feature.",
+  "dont_use_when": "One trait is covering weak areas.",
+  "trade_off": "One bad trait can also sink the whole impression."
+ },
+ {
+  "number": 36,
+  "symbol": "7️⃣",
+  "name": "Miller's Law",
+  "group": "Meaning",
+  "purpose": "Keep groups small enough to hold in mind.",
+  "use_when": "Menus, steps, codes.",
+  "dont_use_when": "Treating 7 as a strict limit.",
+  "trade_off": "Splitting into groups adds levels."
+ },
+ {
+  "number": 37,
+  "symbol": "1️⃣🍩",
+  "name": "Unit Bias",
+  "group": "Meaning",
+  "purpose": "Set the portion that feels complete.",
+  "use_when": "Lessons, tasks, content length.",
+  "dont_use_when": "One unit is too big to finish.",
+  "trade_off": "Users may stop after one unit."
+ },
+ {
+  "number": 38,
+  "symbol": "🌊",
+  "name": "Flow State",
+  "group": "Meaning",
+  "purpose": "Keep users absorbed without interruption.",
+  "use_when": "Creative tools, games, reading.",
+  "dont_use_when": "Users must see an urgent alert.",
+  "trade_off": "Users can lose track of time."
+ },
+ {
+  "number": 39,
+  "symbol": "📓",
+  "name": "Skeuomorphism",
+  "group": "Meaning",
+  "purpose": "Borrow real-world looks to teach use.",
+  "use_when": "New users, new kinds of devices.",
+  "dont_use_when": "It copies real-world limits that digital does not need.",
+  "trade_off": "It can look dated and heavy."
+ },
+ {
+  "number": 40,
+  "symbol": "🧍",
+  "name": "Singularity Effect",
+  "group": "Meaning",
+  "purpose": "Show one person's story instead of a crowd.",
+  "use_when": "Fundraising, testimonials, impact.",
+  "dont_use_when": "The scale is the main message.",
+  "trade_off": "One story may not represent everyone."
+ },
+ {
+  "number": 41,
+  "symbol": "🎁↩️",
+  "name": "Reciprocity",
+  "group": "Meaning",
+  "purpose": "Give value first so users give back.",
+  "use_when": "Free trials, free content, welcome gifts.",
+  "dont_use_when": "The gift has hidden strings.",
+  "trade_off": "Giving value for free costs you."
+ },
+ {
+  "number": 42,
+  "symbol": "👑",
+  "name": "Authority Bias",
+  "group": "Meaning",
+  "purpose": "Build trust through experts or known names.",
+  "use_when": "Endorsements, certifications.",
+  "dont_use_when": "The authority is fake or unrelated.",
+  "trade_off": "Users may stop thinking for themselves."
+ },
+ {
+  "number": 43,
+  "symbol": "🧷",
+  "name": "Pseudo-Set Framing",
+  "group": "Meaning",
+  "purpose": "Show tasks as a set worth finishing.",
+  "use_when": "Profile setup, checklists.",
+  "dont_use_when": "The set is padded with useless tasks.",
+  "trade_off": "An unfinished set can annoy users."
+ },
+ {
+  "number": 44,
+  "symbol": "🎰",
+  "name": "Variable Reward",
+  "group": "Meaning",
+  "purpose": "Keep interest with unpredictable rewards.",
+  "use_when": "Loyalty programs, games.",
+  "dont_use_when": "It builds compulsive use.",
+  "trade_off": "It can harm wellbeing and trust."
+ },
+ {
+  "number": 45,
+  "symbol": "👯",
+  "name": "Group Attractiveness Effect",
+  "group": "Meaning",
+  "purpose": "Show items together so they look better.",
+  "use_when": "Galleries, bundles, team pages.",
+  "dont_use_when": "The group hides weak items.",
+  "trade_off": "Single items can look weaker alone."
+ },
+ {
+  "number": 46,
+  "symbol": "🎓🙃",
+  "name": "Curse of Knowledge",
+  "group": "Meaning",
+  "purpose": "Remember users do not know what you know.",
+  "use_when": "Copy, onboarding, help text.",
+  "dont_use_when": "Writing in team jargon.",
+  "trade_off": "Explaining more can bore experts."
+ },
+ {
+  "number": 47,
+  "symbol": "💡",
+  "name": "Aha! moment",
+  "group": "Meaning",
+  "purpose": "Get new users to the product's value fast.",
+  "use_when": "Onboarding, first session.",
+  "dont_use_when": "Long setup comes before any value.",
+  "trade_off": "Skipping setup can leave gaps later."
+ },
+ {
+  "number": 48,
+  "symbol": "⏰🙋",
+  "name": "Self-Initiated Triggers",
+  "group": "Meaning",
+  "purpose": "Let users set their own reminders.",
+  "use_when": "Habits, tasks, goals.",
+  "dont_use_when": "Forcing default reminders on everyone.",
+  "trade_off": "Some users never set any."
+ },
+ {
+  "number": 49,
+  "symbol": "📋😊",
+  "name": "Survey Bias",
+  "group": "Meaning",
+  "purpose": "Get honest answers from users.",
+  "use_when": "Surveys, feedback, research.",
+  "dont_use_when": "Asking leading or personal questions without privacy.",
+  "trade_off": "Anonymous answers give less context."
+ },
+ {
+  "number": 50,
+  "symbol": "🤯",
+  "name": "Cognitive Dissonance",
+  "group": "Meaning",
+  "purpose": "Reduce conflict between beliefs and actions.",
+  "use_when": "Confirmations, after-purchase messages.",
+  "dont_use_when": "Creating guilt to push action.",
+  "trade_off": "Some conflict can motivate change."
+ },
+ {
+  "number": 51,
+  "symbol": "🏁",
+  "name": "Goal Gradient Effect",
+  "group": "Meaning",
+  "purpose": "Show progress so users push to finish.",
+  "use_when": "Progress bars, loyalty cards.",
+  "dont_use_when": "The progress is fake.",
+  "trade_off": "Users may slow down near the start."
+ },
+ {
+  "number": 52,
+  "symbol": "🔭",
+  "name": "Feedforward",
+  "group": "Meaning",
+  "purpose": "Show what will happen before users act.",
+  "use_when": "Button labels, previews, hover states.",
+  "dont_use_when": "Labels are vague, like \"Submit\".",
+  "trade_off": "Clear labels take more space."
+ },
+ {
+  "number": 53,
+  "symbol": "🪒",
+  "name": "Occam's Razor",
+  "group": "Meaning",
+  "purpose": "Pick the simplest solution that works.",
+  "use_when": "Feature decisions, layouts.",
+  "dont_use_when": "Real needs are complex.",
+  "trade_off": "Simple can miss edge cases."
+ },
+ {
+  "number": 54,
+  "symbol": "🌱🏢",
+  "name": "Noble Edge Effect",
+  "group": "Meaning",
+  "purpose": "Show real social responsibility.",
+  "use_when": "Brand, about pages, impact reports.",
+  "dont_use_when": "The claim is empty.",
+  "trade_off": "Claims invite checks, and failure hurts more."
+ },
+ {
+  "number": 55,
+  "symbol": "👀📹",
+  "name": "Hawthorne Effect",
+  "group": "Meaning",
+  "purpose": "Allow for people acting differently when watched.",
+  "use_when": "Usability tests, interviews.",
+  "dont_use_when": "Treating test behavior as real behavior.",
+  "trade_off": "Unwatched data lacks context."
+ },
+ {
+  "number": 56,
+  "symbol": "🔙🔮",
+  "name": "Hindsight Bias",
+  "group": "Meaning",
+  "purpose": "Record predictions before results come in.",
+  "use_when": "Experiments, retrospectives.",
+  "dont_use_when": "Rewriting the story after launch.",
+  "trade_off": "Writing it down takes time."
+ },
+ {
+  "number": 57,
+  "symbol": "🟦🟦",
+  "name": "Law of Similarity",
+  "group": "Meaning",
+  "purpose": "Give the same look to the same function.",
+  "use_when": "Buttons, links, icons.",
+  "dont_use_when": "Different functions would share one style.",
+  "trade_off": "Strict sameness limits emphasis."
+ },
+ {
+  "number": 58,
+  "symbol": "🔷",
+  "name": "Law of Prägnanz",
+  "group": "Meaning",
+  "purpose": "Use simple shapes people read fast.",
+  "use_when": "Icons, logos, layouts.",
+  "dont_use_when": "The shape needs study to understand.",
+  "trade_off": "Too simple can lose meaning."
+ },
+ {
+  "number": 59,
+  "symbol": "🚫📣",
+  "name": "Streisand Effect",
+  "group": "Meaning",
+  "purpose": "Avoid hiding things in a way that draws attention.",
+  "use_when": "Crisis messages, takedown decisions.",
+  "dont_use_when": "Silencing criticism.",
+  "trade_off": "Openness exposes the problem."
+ },
+ {
+  "number": 60,
+  "symbol": "🔦🧍",
+  "name": "Spotlight Effect",
+  "group": "Meaning",
+  "purpose": "Lower users' fear of being judged.",
+  "use_when": "Social features, profiles, posting.",
+  "dont_use_when": "Activity is public by default.",
+  "trade_off": "More privacy can mean less social energy."
+ },
+ {
+  "number": 61,
+  "symbol": "🌅",
+  "name": "Fresh Start Effect",
+  "group": "Meaning",
+  "purpose": "Prompt action at new beginnings.",
+  "use_when": "Mondays, new year, birthdays.",
+  "dont_use_when": "Dates are your only motivation tool.",
+  "trade_off": "Motivation fades after the start."
+ },
+ {
+  "number": 108,
+  "symbol": "🧠⚠️",
+  "name": "Cognitive Bias",
+  "group": "Meaning",
+  "purpose": "Know that thinking errors shape choices.",
+  "use_when": "Research, design reviews.",
+  "dont_use_when": "Using biases against users.",
+  "trade_off": "Correcting for bias takes extra effort."
+ },
+ {
+  "number": 110,
+  "symbol": "🧭",
+  "name": "Jakob's Law",
+  "group": "Meaning",
+  "purpose": "Work like the apps users already know.",
+  "use_when": "Navigation, checkout, common flows.",
+  "dont_use_when": "Copying blocks a needed new idea.",
+  "trade_off": "Your product can look like everyone else's."
+ },
+ {
+  "number": 119,
+  "symbol": "⭕",
+  "name": "Law of Closure",
+  "group": "Meaning",
+  "purpose": "Let the brain complete simple shapes.",
+  "use_when": "Icons, loaders, logos.",
+  "dont_use_when": "The gaps make the shape unclear.",
+  "trade_off": "Unclear shapes confuse users."
+ },
+ {
+  "number": 62,
+  "symbol": "👷",
+  "name": "Labor Illusion",
+  "group": "Time",
+  "purpose": "Show the work to raise value.",
+  "use_when": "Search, matching, processing.",
+  "dont_use_when": "Adding fake delays.",
+  "trade_off": "The product can feel slower."
+ },
+ {
+  "number": 63,
+  "symbol": "🛋️",
+  "name": "Default Bias",
+  "group": "Time",
+  "purpose": "Set good defaults, since most users keep them.",
+  "use_when": "Settings, privacy, plans.",
+  "dont_use_when": "The default serves only the business.",
+  "trade_off": "A bad default spreads to everyone."
+ },
+ {
+  "number": 64,
+  "symbol": "🔄💰",
+  "name": "Investment Loops",
+  "group": "Time",
+  "purpose": "Get users to put in effort that brings them back.",
+  "use_when": "Profiles, content, connections.",
+  "dont_use_when": "It traps users' data.",
+  "trade_off": "Effort up front can scare new users."
+ },
+ {
+  "number": 65,
+  "symbol": "😖📉",
+  "name": "Loss Aversion",
+  "group": "Time",
+  "purpose": "Show what users would lose.",
+  "use_when": "Trial endings, saving progress.",
+  "dont_use_when": "It becomes fear-based pressure.",
+  "trade_off": "It feels negative."
+ },
+ {
+  "number": 66,
+  "symbol": "🧱🔁",
+  "name": "Commitment & Consistency",
+  "group": "Time",
+  "purpose": "Start small so users stay consistent.",
+  "use_when": "Small first steps, personal goals.",
+  "dont_use_when": "Tricking users into commitments.",
+  "trade_off": "Users can feel trapped."
+ },
+ {
+  "number": 67,
+  "symbol": "🕳️💸",
+  "name": "Sunk Cost Effect",
+  "group": "Time",
+  "purpose": "Understand why users stay with things.",
+  "use_when": "Retention and offboarding design.",
+  "dont_use_when": "Using it to trap users.",
+  "trade_off": "You keep users who are unhappy."
+ },
+ {
+  "number": 68,
+  "symbol": "😩",
+  "name": "Decision Fatigue",
+  "group": "Time",
+  "purpose": "Cut the number of decisions.",
+  "use_when": "Long flows, setup.",
+  "dont_use_when": "Users want those choices.",
+  "trade_off": "Fewer choices mean less control."
+ },
+ {
+  "number": 69,
+  "symbol": "🙅",
+  "name": "Reactance",
+  "group": "Time",
+  "purpose": "Avoid making users feel forced.",
+  "use_when": "Permissions, upsells, consent.",
+  "dont_use_when": "Blocking content behind walls.",
+  "trade_off": "Soft asks convert less."
+ },
+ {
+  "number": 70,
+  "symbol": "🔬🧑‍🔬",
+  "name": "Observer-Expectancy Effect",
+  "group": "Time",
+  "purpose": "Keep researcher beliefs out of tests.",
+  "use_when": "User tests, interviews.",
+  "dont_use_when": "Asking leading questions.",
+  "trade_off": "Neutral scripts can feel stiff."
+ },
+ {
+  "number": 71,
+  "symbol": "🤏",
+  "name": "Weber's Law",
+  "group": "Time",
+  "purpose": "Change things in small steps.",
+  "use_when": "Redesigns, price changes.",
+  "dont_use_when": "A big change is truly needed.",
+  "trade_off": "Small steps take longer."
+ },
+ {
+  "number": 72,
+  "symbol": "🔨",
+  "name": "Law of the Instrument",
+  "group": "Time",
+  "purpose": "Pick the right tool for the problem.",
+  "use_when": "Choosing methods, design reviews.",
+  "dont_use_when": "One favorite method is used for everything.",
+  "trade_off": "Learning new tools takes time."
+ },
+ {
+  "number": 73,
+  "symbol": "🍫🏃",
+  "name": "Temptation Bundling",
+  "group": "Time",
+  "purpose": "Pair hard tasks with something enjoyable.",
+  "use_when": "Fitness, learning, chores.",
+  "dont_use_when": "The reward distracts from the task.",
+  "trade_off": "Users may only do it for the reward."
+ },
+ {
+  "number": 74,
+  "symbol": "⏱️",
+  "name": "Parkinson's Law",
+  "group": "Time",
+  "purpose": "Set time limits so tasks don't grow.",
+  "use_when": "Time estimates, sprints.",
+  "dont_use_when": "Limits pressure users.",
+  "trade_off": "Rushing can lower quality."
+ },
+ {
+  "number": 75,
+  "symbol": "🦚",
+  "name": "Dunning-Kruger Effect",
+  "group": "Time",
+  "purpose": "Help beginners see what they don't know.",
+  "use_when": "Skill checks, onboarding.",
+  "dont_use_when": "It talks down to users.",
+  "trade_off": "Honest feedback can discourage."
+ },
+ {
+  "number": 76,
+  "symbol": "😡🧠",
+  "name": "Affect Heuristic",
+  "group": "Time",
+  "purpose": "Design for how emotions shape judgment.",
+  "use_when": "Tone, visuals, error states.",
+  "dont_use_when": "Manipulating feelings.",
+  "trade_off": "Emotional design can backfire."
+ },
+ {
+  "number": 77,
+  "symbol": "🍪⏳",
+  "name": "Hyperbolic Discounting",
+  "group": "Time",
+  "purpose": "Give quick rewards for long-term goals.",
+  "use_when": "Savings, health, learning.",
+  "dont_use_when": "Only far-off benefits are shown.",
+  "trade_off": "Quick rewards can replace the long goal."
+ },
+ {
+  "number": 78,
+  "symbol": "💳",
+  "name": "Cashless Effect",
+  "group": "Time",
+  "purpose": "Understand that people spend more without cash.",
+  "use_when": "Payments, wallets, bill splitting.",
+  "dont_use_when": "It hides the real cost.",
+  "trade_off": "It can hurt trust and users' finances."
+ },
+ {
+  "number": 79,
+  "symbol": "🕰️",
+  "name": "Chronoception",
+  "group": "Time",
+  "purpose": "Make waits feel shorter.",
+  "use_when": "Loaders, progress, animation.",
+  "dont_use_when": "Animation slows a fast task.",
+  "trade_off": "Motion adds time to every visit."
+ },
+ {
+  "number": 80,
+  "symbol": "🏆👉",
+  "name": "Self-serving bias",
+  "group": "Time",
+  "purpose": "Avoid blaming users.",
+  "use_when": "Error messages, failures.",
+  "dont_use_when": "Copy says \"you did it wrong\".",
+  "trade_off": "Taking the blame can look weak."
+ },
+ {
+  "number": 81,
+  "symbol": "8️⃣0️⃣",
+  "name": "Pareto Principle",
+  "group": "Time",
+  "purpose": "Focus on the 20% that drives most value.",
+  "use_when": "Roadmaps, bug fixing.",
+  "dont_use_when": "Small user groups still matter.",
+  "trade_off": "Edge needs get dropped."
+ },
+ {
+  "number": 82,
+  "symbol": "🗝️",
+  "name": "Discoverability",
+  "group": "Time",
+  "purpose": "Make features easy to find.",
+  "use_when": "Navigation, new features.",
+  "dont_use_when": "Key features hide behind gestures.",
+  "trade_off": "Showing everything adds clutter."
+ },
+ {
+  "number": 83,
+  "symbol": "💥",
+  "name": "Backfire Effect",
+  "group": "Time",
+  "purpose": "Correct beliefs without attacking them.",
+  "use_when": "Education, wrong information.",
+  "dont_use_when": "Corrections are blunt.",
+  "trade_off": "Gentle correction is slower."
+ },
+ {
+  "number": 84,
+  "symbol": "🪞",
+  "name": "False Consensus Effect",
+  "group": "Time",
+  "purpose": "Test with real users, not yourself.",
+  "use_when": "Research, product decisions.",
+  "dont_use_when": "Assuming everyone thinks like you.",
+  "trade_off": "Research costs time."
+ },
+ {
+  "number": 85,
+  "symbol": "🚌",
+  "name": "Bandwagon Effect",
+  "group": "Time",
+  "purpose": "Show growing popularity.",
+  "use_when": "Trending lists, \"most popular\" labels.",
+  "dont_use_when": "The trend is fake.",
+  "trade_off": "Users may follow the crowd instead of their fit."
+ },
+ {
+  "number": 86,
+  "symbol": "🔮🃏",
+  "name": "Barnum-Forer Effect",
+  "group": "Time",
+  "purpose": "Make general content feel personal.",
+  "use_when": "Quiz results, recommendations.",
+  "dont_use_when": "Pretending general content is personalized.",
+  "trade_off": "Users lose trust when they notice."
+ },
+ {
+  "number": 87,
+  "symbol": "🎱",
+  "name": "Second-Order Effect",
+  "group": "Time",
+  "purpose": "Think about what follows the first result.",
+  "use_when": "Feature planning, policies.",
+  "dont_use_when": "Shipping without long-term thinking.",
+  "trade_off": "It slows decisions."
+ },
+ {
+  "number": 88,
+  "symbol": "🪑",
+  "name": "IKEA Effect",
+  "group": "Time",
+  "purpose": "Let users build part of it.",
+  "use_when": "Customization, setup.",
+  "dont_use_when": "It means too much work.",
+  "trade_off": "Effort can scare some users."
+ },
+ {
+  "number": 89,
+  "symbol": "📅🙃",
+  "name": "Planning Fallacy",
+  "group": "Time",
+  "purpose": "Set realistic time estimates.",
+  "use_when": "Project plans, task time labels.",
+  "dont_use_when": "Only best-case times are shown.",
+  "trade_off": "Honest estimates look longer."
+ },
+ {
+  "number": 109,
+  "symbol": "⚡",
+  "name": "Doherty Threshold",
+  "group": "Time",
+  "purpose": "Respond in under 400 milliseconds.",
+  "use_when": "Interactions, search, typing.",
+  "dont_use_when": "A slow response has no feedback.",
+  "trade_off": "Speed costs engineering work."
+ },
+ {
+  "number": 113,
+  "symbol": "📖🚫",
+  "name": "Paradox of the Active User",
+  "group": "Time",
+  "purpose": "Teach inside the product.",
+  "use_when": "Onboarding, tooltips.",
+  "dont_use_when": "Relying on long manuals.",
+  "trade_off": "Tips in context can interrupt."
+ },
+ {
+  "number": 114,
+  "symbol": "📥📤",
+  "name": "Postel's Law",
+  "group": "Time",
+  "purpose": "Accept varied input and give clean output.",
+  "use_when": "Forms, dates, phone numbers.",
+  "dont_use_when": "The input cannot be handled safely.",
+  "trade_off": "More engineering work."
+ },
+ {
+  "number": 116,
+  "symbol": "⚡👁️",
+  "name": "Rule of the First Impression",
+  "group": "Time",
+  "purpose": "Make the first seconds count.",
+  "use_when": "Landing page, app store, first screen.",
+  "dont_use_when": "The first screen loads slowly.",
+  "trade_off": "Polishing the first screen takes effort from the rest."
+ },
+ {
+  "number": 90,
+  "symbol": "🚪👋",
+  "name": "Provide Exit Points",
+  "group": "Memory",
+  "purpose": "End sessions at a good moment.",
+  "use_when": "Feeds, finished tasks.",
+  "dont_use_when": "Using endless scroll to trap users.",
+  "trade_off": "Sessions get shorter."
+ },
+ {
+  "number": 91,
+  "symbol": "⛰️🏁",
+  "name": "Peak-End Rule",
+  "group": "Memory",
+  "purpose": "Design the best moment and the ending.",
+  "use_when": "Onboarding, end of checkout, support.",
+  "dont_use_when": "The ending is left as an afterthought.",
+  "trade_off": "The middle gets less attention."
+ },
+ {
+  "number": 92,
+  "symbol": "👃🎵",
+  "name": "Sensory Appeal",
+  "group": "Memory",
+  "purpose": "Use sound, motion and touch.",
+  "use_when": "Haptics, sounds, animation.",
+  "dont_use_when": "It overloads senses or ignores accessibility.",
+  "trade_off": "It can annoy some users."
+ },
+ {
+  "number": 93,
+  "symbol": "⏸️",
+  "name": "Zeigarnik Effect",
+  "group": "Memory",
+  "purpose": "Use unfinished tasks to bring users back.",
+  "use_when": "Profile completion, saved drafts.",
+  "dont_use_when": "It turns into nagging.",
+  "trade_off": "It can cause stress."
+ },
+ {
+  "number": 94,
+  "symbol": "🫴",
+  "name": "Endowment Effect",
+  "group": "Memory",
+  "purpose": "Make users feel ownership early.",
+  "use_when": "Trials, personalization.",
+  "dont_use_when": "Taking things away harshly.",
+  "trade_off": "Removing something hurts more."
+ },
+ {
+  "number": 95,
+  "symbol": "📦",
+  "name": "Chunking",
+  "group": "Memory",
+  "purpose": "Group information into small parts.",
+  "use_when": "Phone numbers, long forms, content.",
+  "dont_use_when": "Splitting a whole that needs to stay together.",
+  "trade_off": "More sections to move through."
+ },
+ {
+  "number": 96,
+  "symbol": "🖼️🧠",
+  "name": "Picture Superiority Effect",
+  "group": "Memory",
+  "purpose": "Use images to help memory.",
+  "use_when": "Onboarding, icons, instructions.",
+  "dont_use_when": "Images are only decoration.",
+  "trade_off": "Images load slower and need alt text."
+ },
+ {
+  "number": 97,
+  "symbol": "🏛️",
+  "name": "Method of Loci",
+  "group": "Memory",
+  "purpose": "Tie content to fixed places.",
+  "use_when": "Navigation, spatial layouts.",
+  "dont_use_when": "Things move around often.",
+  "trade_off": "Fixed layouts limit change."
+ },
+ {
+  "number": 98,
+  "symbol": "🐕🦴",
+  "name": "Shaping",
+  "group": "Memory",
+  "purpose": "Reward small steps to build a behavior.",
+  "use_when": "Habit apps, onboarding.",
+  "dont_use_when": "Rewarding empty actions.",
+  "trade_off": "It is slow."
+ },
+ {
+  "number": 99,
+  "symbol": "🎉",
+  "name": "Delighters",
+  "group": "Memory",
+  "purpose": "Add small surprises.",
+  "use_when": "Success states, empty states.",
+  "dont_use_when": "They block the task or repeat too often.",
+  "trade_off": "They fade with repetition."
+ },
+ {
+  "number": 100,
+  "symbol": "💭🔔",
+  "name": "Internal Trigger",
+  "group": "Memory",
+  "purpose": "Link the product to a feeling or need.",
+  "use_when": "Habit products.",
+  "dont_use_when": "Exploiting negative feelings.",
+  "trade_off": "It can create dependency."
+ },
+ {
+  "number": 101,
+  "symbol": "👁️✅",
+  "name": "Recognition Over Recall",
+  "group": "Memory",
+  "purpose": "Show options instead of making users remember.",
+  "use_when": "Menus, recent items, autocomplete.",
+  "dont_use_when": "Commands are hidden.",
+  "trade_off": "Visible options use space."
+ },
+ {
+  "number": 102,
+  "symbol": "📚",
+  "name": "Storytelling Effect",
+  "group": "Memory",
+  "purpose": "Use stories so content sticks.",
+  "use_when": "Onboarding, marketing, case studies.",
+  "dont_use_when": "The story has no substance.",
+  "trade_off": "Stories take longer than facts."
+ },
+ {
+  "number": 103,
+  "symbol": "👎",
+  "name": "Negativity Bias",
+  "group": "Memory",
+  "purpose": "Prevent and repair bad moments.",
+  "use_when": "Errors, support, refunds.",
+  "dont_use_when": "Small negatives get ignored.",
+  "trade_off": "Fixes cost time and money."
+ },
+ {
+  "number": 104,
+  "symbol": "🆕🧠",
+  "name": "Availability Heuristic",
+  "group": "Memory",
+  "purpose": "Keep key information recent and visible.",
+  "use_when": "Reminders, summaries.",
+  "dont_use_when": "Rare, memorable cases drive your decisions.",
+  "trade_off": "Recent items can push out important older ones."
+ },
+ {
+  "number": 105,
+  "symbol": "📆🧠",
+  "name": "Spacing Effect",
+  "group": "Memory",
+  "purpose": "Spread learning over time.",
+  "use_when": "Learning apps, onboarding tips.",
+  "dont_use_when": "Everything sits in one big tutorial.",
+  "trade_off": "Full skill takes longer."
+ },
+ {
+  "number": 106,
+  "symbol": "🥇🥉",
+  "name": "Serial Position Effect",
+  "group": "Memory",
+  "purpose": "Put key items first and last.",
+  "use_when": "Navigation bars, lists.",
+  "dont_use_when": "Key items would sit in the middle.",
+  "trade_off": "Middle items get missed."
+ },
+ {
+  "number": 115,
+  "symbol": "🧮",
+  "name": "Working Memory",
+  "group": "Memory",
+  "purpose": "Don't make users hold information across screens.",
+  "use_when": "Multi-step forms, comparisons.",
+  "dont_use_when": "Users would have to remember codes.",
+  "trade_off": "Repeating information uses space."
+ }
+]
