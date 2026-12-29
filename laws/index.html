@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="../css/sheet.css">
 <link rel="stylesheet" href="../css/page.css">
 <link rel="stylesheet" href="../css/dark.css">
+<link rel="stylesheet" href="../css/brand.css">
 <style>
 /* This page only. Parts live in css/. */
 *{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--navy);font:var(--p-body)}
@@ -18,12 +19,11 @@ main{max-width:480px;margin:0 auto;padding-bottom:24px}section{padding:12px 16px
 .law svg{flex:none;width:20px;height:20px}.law[open] svg{transform:rotate(180deg)}
 .law dl{margin:0;padding:0 16px 16px 76px}.law dt{font:var(--p-help);color:var(--quiet);margin-top:8px}.law dd{margin:0}[hidden]{display:none!important}
 .sitenav{margin:16px 16px 0}
-.mode{position:sticky;top:0;z-index:50;padding:12px 16px 4px;background:var(--page)}
 </style>
 </head>
 <body><main>
 <nav class="tabs sitenav" aria-label="JY Not design"><a href="../">Design system</a><a href="../rules/">Rules</a><a href="../laws/" aria-current=page>UX laws</a></nav>
-<div class="mode"><div class="tabs" role="group" aria-label="Mode"><button data-mode="light" aria-pressed="true">Light: Kinsppl</button><button data-mode="dark" aria-pressed="false">Dark: Bluejesus</button></div></div>
+<div class="brands" role="group" aria-label="Light or dark"><button class="b-light tap" data-mode="light" aria-pressed="true"><img src="../assets/kinsppl-logo.png" alt="Kinsppl"><span class="say"><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"/></svg><span class="on">Light</span><span class="off">Switch to light</span></span></button><button class="b-dark tap" data-mode="dark" aria-pressed="false"><img src="../assets/bluejesus-logo-dark.png" alt="Bluejesus"><span class="say"><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.500"/></svg><span class="on">Dark</span><span class="off">Switch to dark</span></span></button></div>
 <script src="../js/mode.js"></script>
 <div class="find"><label class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Search 119 UX laws" aria-label="Search UX laws"></label></div>
 <section id="information"><h1>Information <small>34</small></h1>
@@ -155,6 +155,7 @@ main{max-width:480px;margin:0 auto;padding-bottom:24px}section{padding:12px 16px
 </section>
 <p class="none" id="none" role="status" hidden>No UX law matches that.</p>
 </main>
+<script src="../js/scroll.js"></script>
 <script>
 const q=document.getElementById('q'),laws=[...document.querySelectorAll('.law')];
 q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase().replace(/’/g,"'");laws.forEach(l=>l.hidden=!l.textContent.toLowerCase().includes(s));let any=false;document.querySelectorAll('main>section').forEach(x=>{x.hidden=!x.querySelector('.law:not([hidden])');any=any||!x.hidden});document.getElementById('none').hidden=any});
